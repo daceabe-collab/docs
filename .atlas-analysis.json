@@ -1,0 +1,42 @@
+{
+  "projectType": "saas",
+  "projectName": "Daily Nutrition",
+  "projectDescription": "A local nutrition club in Rice, MN serving healthy meal-replacement shakes, loaded energy teas, and protein coffee.",
+  "theme": "almond",
+  "primaryColor": "#39b54a",
+  "lightColor": "#e8f8ea",
+  "darkColor": "#2c963a",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Welcome",
+        "pages": ["introduction", "our-story"]
+      },
+      {
+        "group": "Menu",
+        "pages": ["menu/shakes", "menu/loaded-teas", "menu/protein-coffee"]
+      },
+      {
+        "group": "Ordering",
+        "pages": ["ordering/how-to-order", "ordering/loyalty-rewards"]
+      },
+      {
+        "group": "Visit Us",
+        "pages": ["visit/hours-location", "visit/events", "visit/contact"]
+      },
+      {
+        "group": "FAQ",
+        "pages": ["faq"]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Meal-replacement protein shakes with great flavor variety",
+    "Loaded energy teas with vibrant, refreshing flavors",
+    "Protein coffee for a nutritious caffeine boost",
+    "Online ordering for quick pickup",
+    "Community events and local engagement in Rice, MN",
+    "Friendly, personalized service"
+  ],
+  "publicApiSurface": []
+}
